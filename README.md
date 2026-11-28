@@ -1,6 +1,4 @@
 <<<<<<< HEAD
-# Vamanan-V
-# Vamanan-V---Loan-Collection
 # Vamanan-V---Loan-Collection
 =======
 # Vamanan-V_FinCollect
@@ -94,5 +92,4 @@ pattern used in the wss-ecommerce app.
   `ApiService` calls + normalization helpers.
 - Persist `PrivilegeService` toggles server-side (e.g. a
   `admin_page_permissions` table) instead of in-memory.
-# Finance_Collect_Frontend
->>>>>>> 083851e08222d1853d3cd6d891301e38a11d5442
+>>>>>>> 
